@@ -70,7 +70,7 @@ Point `ballershq.com` (and `www`) at the host through DNS in cPanel.
 - [ ] **Peer ratings:** shown as a feature, but the app has no rating screens yet.
 
 ### Content defaults (decided 2026-09-13, change as needed)
-- [x] Launch date: 1 October 2026, Abuja (hero countdown + final CTA + FAQ; target `2026-10-01T00:00:00+01:00` in `data-launch`)
+- [x] Launch date: **retired 2026-11-23** — no fixed date; the hero pill, final CTA and FAQ now show static "Coming soon to Abuja" copy, and the countdown JS (`initCountdown` in `assets/js/main.js`) was removed since its clamped-at-zero logic was silently claiming "We're live in Abuja" once the 1 Nov target passed with no launch. Set a new `data-launch`-driven countdown only once a real date is confirmed.
 - [x] Founding arenas strip: removed until real partner logos are available
 - [x] Referral reward: ₦500 to the referrer when the friend's first booking is confirmed (seeded `REFERRAL_REWARD` fee config)
 - [x] Final CTA perk: no promised perk; "be the first to know when bookings open in Abuja"
