@@ -81,18 +81,6 @@
 .about-card p { margin: 0; }
 .split-story { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 80px; align-items: start; }
 .split-story .stack { gap: 16px; }
-.team-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
-.team-card { display: flex; flex-direction: column; gap: 14px; padding: 24px; }
-.team-card .avatar-lg {
-  width: 56px; height: 56px; border-radius: 9999px; display: flex; align-items: center; justify-content: center;
-  font-family: var(--font-num); font-weight: 700; font-size: 18px; color: var(--text);
-}
-.team-card h3 { font-size: 17px; line-height: 24px; font-weight: 700; margin: 0; }
-.team-card p { margin: 0; font-size: 14px; color: var(--text-2); }
-.bg-green-deep { background: #0B6B3A; }
-.bg-teal-deep { background: #155E75; }
-.bg-violet-deep { background: #6D28D9; }
-.bg-amber-deep { background: #92400E; }
 .about-head { display: flex; flex-direction: column; gap: 14px; max-width: 720px; margin-bottom: 48px; }
 .section--alt { background: var(--bg-alt); border-block: 1px solid #18202A; }
 .stat-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
@@ -113,7 +101,6 @@
   .toc-mobile a { display: flex; gap: 10px; padding: 10px 8px; font-size: 15px; color: var(--text-2); text-decoration: none; }
   .toc-mobile a::before { content: counter(toc, decimal-leading-zero); font-family: var(--font-num); font-size: 12px; font-weight: 700; color: var(--text-4); padding-top: 2px; }
   .about-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .split-story { grid-template-columns: minmax(0, 1fr); gap: 32px; }
 }
 @media (max-width: 768px) {
@@ -125,7 +112,7 @@
   .prose h2 { font-size: 22px; line-height: 30px; gap: 10px; }
   .prose p, .prose li { font-size: 15px; line-height: 25px; }
   .contact-card { grid-template-columns: minmax(0, 1fr); }
-  .about-grid, .team-grid, .stat-row { grid-template-columns: minmax(0, 1fr); }
+  .about-grid, .stat-row { grid-template-columns: minmax(0, 1fr); }
   .about-card { padding: 22px; }
   .about-head { margin-bottom: 28px; }
 }
